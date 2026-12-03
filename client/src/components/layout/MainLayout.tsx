@@ -48,6 +48,7 @@ import { useQuery } from "@tanstack/react-query";
 
 import groupLogo from "../../assets/asiri-logo.png";
 import { getLatestVersion } from "../../api/gitHubApi";
+import CipherTekLogo from "../../assets/cipherTek.png";
 const drawerWidth = 265;
 
 const openedMixin = (theme: Theme): CSSObject => ({
@@ -479,10 +480,26 @@ const DrawerContent = ({
             py: 1,
             display: "flex",
             alignItems: "center",
-            justifyContent: "flex-end",
+            justifyContent: "space-between",
             backgroundColor: "rgba(255, 255, 255, 0.04)",
           }}
         >
+          <Typography
+            variant="overline"
+            sx={{
+              color: "#000000",
+              fontWeight: 600,
+              letterSpacing: "0.08em",
+            }}
+          >
+            Developed By
+            <img
+              src={CipherTekLogo}
+              alt="CipherTek"
+              height={30}
+              style={{ verticalAlign: "middle", margin: "0 0.4rem" }}
+            />{" "}
+          </Typography>
           <Typography
             variant="overline"
             sx={{
@@ -491,7 +508,7 @@ const DrawerContent = ({
               letterSpacing: "0.08em",
             }}
           >
-            App Version {gitVersionData?.tagName ?? "N/A"}
+            {gitVersionData?.tagName ?? "N/A"}
           </Typography>
         </Box>
       </Box>

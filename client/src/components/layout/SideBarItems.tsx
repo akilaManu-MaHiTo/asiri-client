@@ -97,9 +97,9 @@ export const sidebarItems: Array<SidebarItem> = [
   //   href: "/admin/users",
   //   // accessKey: //  PermissionKeys.ADMIN_USERS_VIEW,
   // },
-  {
-    headline: "Material Summary",
-  },
+  // {
+  //   headline: "Material Summary",
+  // },
   // {
   //   title: "Material Report",
   //   icon: <CategoryOutlinedIcon fontSize="small" />,
